@@ -6,3 +6,11 @@
   *.env
   __pycache__/
   *.secret
+.vs/
+bin/
+obj/
+TestResults/
+*.vsidx
+*.sqlite
+*.user
+coverage.cobertura.xml
